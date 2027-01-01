@@ -95,23 +95,23 @@
                                 box-shadow: 0px 0px {highlight.open ? '10vw' : '0px'} black;
                                 display: {highlight.open || expanded ? 'flex': 'block'}
                             "
-                            onmouseover={() => {
+                            onmouseover={(e) => {
                                 if (!highlight.open) {
-                                    this.style.backgroundColor = categoryMap[groupName]; 
-                                    this.style.color='black'
+                                    e.currentTarget.style.backgroundColor = categoryMap[groupName]; 
+                                    e.currentTarget.style.color='black'
                                 }
                             }}
-                            onmouseleave={() => {
+                            onmouseleave={(e) => {
                                 if (!highlight.open) {
-                                    this.style.backgroundColor = `${categoryMap[groupName]}35`; 
-                                    this.style.color=`${categoryMap[groupName]}80`
+                                    e.currentTarget.style.backgroundColor = `${categoryMap[groupName]}35`; 
+                                    e.currentTarget.style.color=`${categoryMap[groupName]}80`
                                 }
                             }}
-                            onclick={() => {
+                            onclick={(e) => {
                                     highlight.open = true; 
                                     highlight.project = project.title; 
-                                    this.style.backgroundColor = categoryMap[groupName]; 
-                                    this.style.color='black';
+                                    e.currentTarget.style.backgroundColor = categoryMap[groupName]; 
+                                    e.currentTarget.style.color='black';
                                     expanded = groupName;
                                     resolveDimensions();
                                     resolveGroups(groupName, project.title);
