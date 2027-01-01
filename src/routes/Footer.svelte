@@ -4,7 +4,8 @@
 
 <div class='g-footer-container'>
     <div class="g-footer-content">
-        jbvordick@gmail.com | <a href="https://www.linkedin.com/in/jillian-vordick/">LinkedIn</a> | updated 12.28.2026
+        jbvordick@gmail.com | <a href="https://www.linkedin.com/in/jillian-vordick/">LinkedIn</a> | updated 01.01.2027
+        <span>a handmade site</span>
     </div>
 </div>
 
@@ -12,10 +13,10 @@
 
     .g-footer-container {
         background-color: var(--background-color);
-        color: #c7c7c7;
+        color: #858585;
         position: absolute;
         display: flex;
-        align-items: center;
+        align-items: end;
         top: calc(100% - 55px);
         left: 0px;
         height: 60px;
@@ -23,12 +24,17 @@
     }
 
     .g-footer-content {
-        padding: 10px;
-        font-size: 13px;
+        padding: 11px;
+        font-size: 11px;
     }   
 
     .g-footer-content a {
-        color: #c7c7c7 !important;
+        color: #858585 !important;
+    }
+
+    .g-footer-content span {
+        position: absolute;
+        right: 11px;
     }
 
 </style>

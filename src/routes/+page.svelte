@@ -1,5 +1,6 @@
 <script>
     import Footer from './Footer.svelte';
+    import Highlight from './Links.svelte';
     import Projects from './Projects.svelte';
 
     let { data } = $props();
@@ -19,6 +20,7 @@
     }
 
     .g-content-wrapper {
+        height: 100%;
         overflow: hidden;
         overflow-y: hidden;
         background-color: var(--background-color);
