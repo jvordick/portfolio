@@ -4,7 +4,7 @@
 
 <div class='g-footer-container'>
     <div class="g-footer-content">
-        jbvordick@gmail.com | <a href="https://www.linkedin.com/in/jillian-vordick/">LinkedIn</a> | updated 01.01.2027
+        jbvordick@gmail.com | <a href="https://www.linkedin.com/in/jillian-vordick/">LinkedIn</a>
         <span>a handmade site</span>
     </div>
 </div>
