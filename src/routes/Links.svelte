@@ -8,7 +8,7 @@
 
 <div class="g-links">   
     {#each links as link, i}
-        <a href="link">{linkTitles[i]}</a>
+        <a href={link}>{linkTitles[i]}</a>
     {/each}
 </div>
 
