@@ -50,8 +50,6 @@
         } else dimensions = [60,40]
     }
 
-    // $inspect(highlight)
-
 </script>
 
 <div class="g-projects-container" style="--left-width: {dimensions[0]}%; --top-height:{dimensions[1]}%">
